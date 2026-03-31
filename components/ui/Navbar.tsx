@@ -19,7 +19,7 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="font-bold text-xl text-[#C8A951]" style={{ fontFamily: 'Georgia, serif' }}>
-          BAKK
+          BACK
         </Link>
 
         {/* Desktop nav links */}
@@ -41,7 +41,7 @@ export default function Navbar() {
             href="/join"
             className="inline-block bg-[#C8A951] text-[#1B2A4A] rounded-lg px-5 py-2 font-semibold text-sm hover:bg-[#C8A951]/90 transition-colors duration-200"
           >
-            Join BAKK
+            Join BACK
           </Link>
         </div>
 
@@ -75,7 +75,7 @@ export default function Navbar() {
               className="inline-block bg-[#C8A951] text-[#1B2A4A] rounded-lg px-5 py-2 font-semibold text-sm text-center hover:bg-[#C8A951]/90 transition-colors duration-200"
               onClick={() => setMobileOpen(false)}
             >
-              Join BAKK
+              Join BACK
             </Link>
           </div>
         </div>

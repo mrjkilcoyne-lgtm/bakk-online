@@ -1,7 +1,7 @@
 import BuddyGate from '@/components/buddy/BuddyGate';
 
 export const metadata = {
-  title: 'Buddy Matching | BAKK Online',
+  title: 'Buddy Matching | BACK Online',
   description: 'Get matched with a buddy in your destination country. No BACKer spends their first weekend alone.',
 };
 

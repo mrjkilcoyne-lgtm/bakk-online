@@ -42,7 +42,7 @@ export default function MembershipPage() {
             Choose Your Plan
           </h1>
           <p className="text-gray-600 text-lg">
-            Free forever, or go Pro for the full BAKK experience
+            Free forever, or go Pro for the full BACK experience
           </p>
         </div>
 

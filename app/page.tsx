@@ -14,7 +14,7 @@ export default function HomePage() {
       {/* Footer */}
       <footer className="bg-navy-deep py-12 text-center">
         <p className="text-stone text-sm">
-          BAKK Online Ltd | No one moves alone | &copy; 2026
+          BACK Online Ltd | No one moves alone | &copy; 2026
         </p>
       </footer>
     </main>

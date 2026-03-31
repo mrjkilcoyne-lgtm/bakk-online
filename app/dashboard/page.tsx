@@ -7,8 +7,8 @@ import { GUIDE_CATEGORIES } from '@/lib/guides/categories';
 import type { Profile, Post } from '@/types/database';
 
 export const metadata = {
-  title: 'Dashboard | BAKK Online',
-  description: 'Your BAKK dashboard. Track your settlement progress, community activity, and buddy matching status.',
+  title: 'Dashboard | BACK Online',
+  description: 'Your BACK dashboard. Track your settlement progress, community activity, and buddy matching status.',
 };
 
 // Placeholder profile for demo

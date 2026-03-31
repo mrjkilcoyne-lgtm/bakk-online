@@ -2,7 +2,7 @@ import PostcodeLookup from '@/components/civic/PostcodeLookup';
 import VoterEducation from '@/components/civic/VoterEducation';
 
 export const metadata = {
-  title: 'Civic Tools | BAKK Online',
+  title: 'Civic Tools | BACK Online',
   description: 'Find your MP, register to vote, and understand your democratic rights as a Commonwealth citizen in the UK.',
 };
 

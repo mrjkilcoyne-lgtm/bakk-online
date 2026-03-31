@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { Heart, Users, Vote, Shield } from 'lucide-react';
 
 export const metadata = {
-  title: 'About | BAKK Online',
-  description: 'BAKK was built to make moving between the UK, Canada, Australia, and New Zealand feel less like starting from zero.',
+  title: 'About | BACK Online',
+  description: 'BACK was built to make moving between the UK, Canada, Australia, and New Zealand feel less like starting from zero.',
 };
 
 const values = [
@@ -17,7 +17,7 @@ const values = [
     icon: Users,
     title: 'Community Power',
     description:
-      'The best advice comes from people who have done it. BAKK connects you with others on the same journey so you never have to figure it out alone.',
+      'The best advice comes from people who have done it. BACK connects you with others on the same journey so you never have to figure it out alone.',
   },
   {
     icon: Vote,
@@ -40,7 +40,7 @@ export default function AboutPage() {
         {/* Header */}
         <div className="mb-12">
           <h1 className="font-display text-4xl md:text-5xl font-bold text-navy mb-6">
-            About BAKK
+            About BACK
           </h1>
         </div>
 
@@ -48,7 +48,7 @@ export default function AboutPage() {
         <div className="prose prose-navy max-w-none mb-16">
           <div className="rounded-2xl border border-white/20 bg-white/60 backdrop-blur-md p-8 space-y-4">
             <p className="text-gray-700 text-lg leading-relaxed">
-              BAKK was born from a simple observation: moving between the UK, Canada,
+              BACK was born from a simple observation: moving between the UK, Canada,
               Australia, and New Zealand — countries that share a language, a monarch,
               and deep cultural ties — should not mean starting from zero.
             </p>
@@ -60,7 +60,7 @@ export default function AboutPage() {
               actually vote. The bureaucratic maze is real, and it is exhausting.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              BAKK is the social infrastructure that should have existed decades ago.
+              BACK is the social infrastructure that should have existed decades ago.
               Settlement guides written by people who have been through it. A community
               of movers helping movers. Civic tools that unlock the democratic rights
               you already have. And a buddy system that makes sure nobody spends their
@@ -92,7 +92,7 @@ export default function AboutPage() {
                   nations. Former Head of Communications at the Adam Smith Institute.
                   Matt has spent years working on the practical policy frameworks that
                   would make life easier for people moving between these four countries
-                  — and built BAKK to deliver that help right now, regardless of what
+                  — and built BACK to deliver that help right now, regardless of what
                   governments decide.
                 </p>
               </div>

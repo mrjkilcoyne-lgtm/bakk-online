@@ -11,14 +11,14 @@ export default function SignupPage() {
         className="text-[#C8A951] text-2xl tracking-wide mb-10"
         style={{ fontFamily: 'Georgia, serif' }}
       >
-        BAKK
+        BACK
       </Link>
 
       <h1
         className="text-3xl text-[#F5F2ED] mb-2"
         style={{ fontFamily: 'Georgia, serif' }}
       >
-        Join BAKK
+        Join BACK
       </h1>
       <p className="text-[#F5F2ED]/70 mb-10">
         No one moves alone.

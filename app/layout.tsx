@@ -3,11 +3,11 @@ import './globals.css'
 import Navbar from '@/components/ui/Navbar'
 
 export const metadata: Metadata = {
-  title: 'BAKK Online | No One Moves Alone',
+  title: 'BACK Online | No One Moves Alone',
   description:
     'Social infrastructure for CANZUK movers. Guides, community, and buddy matching for citizens relocating between the UK, Canada, Australia, and New Zealand.',
   openGraph: {
-    title: 'BAKK Online | No One Moves Alone',
+    title: 'BACK Online | No One Moves Alone',
     description:
       'Social infrastructure for CANZUK movers. Guides, community, and buddy matching for citizens relocating between the UK, Canada, Australia, and New Zealand.',
     images: ['/og-image.png'],

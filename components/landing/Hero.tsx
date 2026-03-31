@@ -111,7 +111,7 @@ export default function Hero() {
             href="/auth/signup"
             className="group relative bg-[#C8A951] text-[#0F1A2E] font-semibold px-10 py-4 rounded-xl text-lg transition-all duration-300 hover:bg-[#E8D5A0] hover:shadow-[0_0_40px_rgba(200,169,81,0.3)]"
           >
-            Join BAKK
+            Join BACK
             <span className="absolute inset-0 rounded-xl bg-white/0 transition-all duration-300 group-hover:bg-white/10" />
           </Link>
           <Link

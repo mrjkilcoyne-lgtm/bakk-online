@@ -42,7 +42,7 @@ const quickActions = [
 export default function WelcomeHero({ profile }: WelcomeHeroProps) {
   const greeting = profile
     ? `Welcome back, ${profile.display_name.split(' ')[0]}`
-    : 'Welcome to BAKK';
+    : 'Welcome to BACK';
 
   const contextMessage = profile
     ? statusMessages[profile.settler_status] || ''

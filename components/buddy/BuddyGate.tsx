@@ -20,8 +20,8 @@ const countryData: CountryProgress[] = [
   { code: 'NZ', name: 'New Zealand', flag: 'nz', count: 52, target: 1000 },
 ];
 
-const SHARE_URL = 'https://bakk.online';
-const SHARE_TEXT = 'Join BAKK — the community for people moving between the UK, Canada, Australia, and New Zealand. No one moves alone.';
+const SHARE_URL = 'https://back.online';
+const SHARE_TEXT = 'Join BACK — the community for people moving between the UK, Canada, Australia, and New Zealand. No one moves alone.';
 
 export default function BuddyGate() {
   const [copied, setCopied] = useState(false);
@@ -94,7 +94,7 @@ export default function BuddyGate() {
       {/* Share section */}
       <div className="border-t border-stone-dark pt-5">
         <p className="text-sm font-semibold text-navy mb-3 text-center">
-          Share BAKK to unlock faster
+          Share BACK to unlock faster
         </p>
         <div className="flex items-center justify-center gap-3">
           <a

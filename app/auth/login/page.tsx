@@ -11,7 +11,7 @@ export default function LoginPage() {
         className="text-[#C8A951] text-2xl tracking-wide mb-10"
         style={{ fontFamily: 'Georgia, serif' }}
       >
-        BAKK
+        BACK
       </Link>
 
       <h1

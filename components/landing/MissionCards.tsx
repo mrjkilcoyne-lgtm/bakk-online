@@ -39,7 +39,7 @@ export default function MissionCards() {
           OUR MISSION
         </p>
         <h2 className="font-display text-3xl font-bold text-navy">
-          What BAKK Builds
+          What BACK Builds
         </h2>
       </div>
 
